@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="css/1.css"/>
+</head>
+<style>
+    input[type="text"]::placeholder {
+            color:rgb(91, 255, 255);
+        }
+    input[type="password"]::placeholder {
+            color:rgb(91, 255, 255);
+        }
+a{text-decoration:none;}
+</style>
+<body>
+    <form action="index.html" method="get">
+       <div class="box">
+        <h2>Login</h2>
+        <div class="input-box">
+            <label for="name">账号</label>
+            <input type="text" pattern="[0-9]{6}" placeholder="任意输入6位数字" required="required"/>
+        </div>
+        <div class="input-box">
+            <label for="">密码</label>
+            <input type="password" pattern="[0-9]{4}" placeholder="任意输入4位数字" required="required"/>
+        </div>
+        <div class="btn-box ">
+            <a href="index.html">忘记密码？</a>
+            <div>
+<input type="submit" value="登录">
+<input type="submit" value="注册">
+            </div>
+        </div>
+    </div>
+</form>
+</body>
+</html>

@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="utf-8" />
+    <title>邯郸</title>
+    <link href="css/css.css" rel="stylesheet" />
+    <link rel="stylesheet" href="css/swiper-bundle.min.css"> <!-- 引入swiper的CSS文件 -->
+    <style>
+        /* swiper轮播图容器样式 */
+       .swiper-container {
+            width: 1300px;
+            margin: 0 auto;
+            height: 50px;
+            margin-bottom: 550px; /* 与下方主体内容间隔一定距离 */
+        }
+
+        /* 轮播图中的图片样式 */
+       .swiper-slide img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* 分页器样式 */
+       .swiper-pagination-bullet {
+            background-color: #ccc; /* 分页器小圆点默认颜色 */
+            opacity: 0.8; /* 透明度 */
+        }
+
+       .swiper-pagination-bullet-active {
+            background-color: #007bff; /* 当前选中分页器小圆点颜色 */
+        }
+        .swiper-pagination {
+    position: absolute;
+    bottom: 500px;
+}
+
+
+        /* 导航按钮（上一页、下一页）样式 */
+       .swiper-button-next
+       {
+        left: auto;
+        right: 220px;
+    color: #007bff; /* 按钮颜色 */
+    top: 50%; /* 垂直居中 */
+    transform: translateY(-50%);
+    font-size: 24px; /* 调整按钮字体大小，可根据实际效果微调 */
+    width: 40px; /* 调整按钮宽度，可根据实际效果微调 */
+    height: 40px; /* 调整按钮高度，可根据实际效果微调 */
+    line-height: 40px; /* 垂直方向文本居中 */
+    text-align: center;
+    background-color: rgb(63, 188, 250); /* 给按钮添加背景色，增加辨识度，透明度可调整 */
+    border-radius: 50%; /* 将按钮设置为圆形，可根据喜好改成其他形状 */
+    margin: 0 10px; /* 设置按钮与轮播图容器边缘的间距，可根据实际效果微调 */
+}
+       .swiper-button-prev {
+        left: 220px;
+        right: auto;
+    color: #007bff; /* 按钮颜色 */
+    top: 50%; /* 垂直居中 */
+    transform: translateY(-50%);
+    font-size: 24px; /* 调整按钮字体大小，可根据实际效果微调 */
+    width: 40px; /* 调整按钮宽度，可根据实际效果微调 */
+    height: 40px; /* 调整按钮高度，可根据实际效果微调 */
+    line-height: 40px; /* 垂直方向文本居中 */
+    text-align: center;
+    background-color: rgb(63, 188, 250); /* 给按钮添加背景色，增加辨识度，透明度可调整 */
+    border-radius: 50%; /* 将按钮设置为圆形，可根据喜好改成其他形状 */
+    margin: 0 10px; /* 设置按钮与轮播图容器边缘的间距，可根据实际效果微调 */
+}
+    </style>
+</head>
+<body>
+<div class="head">
+
+    <div class="logo"><a href="https://www.hd.gov.cn/" target="_blank"><img src="images/logo.png"/></a></div>
+    <div class="nav">
+        <ul class="nav li top">
+            <li><a href="login.html">登录</a></li>
+            <li><a href="index.html">首页 </a></li>  
+            <li><a href="lishi.html">历史长河</a>
+                <ul class="droplist">
+                    <li><a href="lishi.html">远古至春秋</a></li>
+                </ul>             
+                <ul class="droplist">
+                    <li><a href="lishi.html">秦汉时期</a></li>
+                </ul>
+                <ul class="droplist">
+                    <li><a href="lishi.html">东汉末年至南北朝</a></li>
+                </ul>
+                <ul class="droplist">
+                    <li><a href="lishi.html">隋唐时期</a></li>
+                </ul>
+                <ul class="droplist">
+                    <li><a href="lishi.html">北宋至明清</a></li>
+                </ul>
+                <ul class="droplist">
+                    <li><a href="lishi.html">近代时期</a></li>
+                </ul>                                       
+                <ul class="droplist">
+                    <li><a href="lishi.html">现代时期</a></li>
+                </ul>             
+            </li>
+            <li><a href="dili.html">自然地理</a>
+                <ul class="droplist">
+                    <li><a href="dili.html">地形地貌</a></li>
+                </ul>             
+                <ul class="droplist">
+                    <li><a href="dili.html">气候</a></li>
+                </ul>
+                <ul class="droplist">
+                    <li><a href="dili.html">水文</a></li>
+                </ul>
+                <ul class="droplist">
+                    <li><a href="dili.html">植物资源</a></li>
+                </ul>
+                <ul class="droplist">
+                    <li><a href="dili.html">动物资源</a></li>
+                </ul>
+                <ul class="droplist">
+                    <li><a href="dili.html">矿产资源</a></li>
+                </ul>                                         
+            </li>
+            <li><a href="wenhua.html">历史文化</a>
+                <ul class="droplist">
+                    <li><a href="wenhua.html">赵文化</a></li>
+                </ul>             
+                <ul class="droplist">
+                    <li><a href="wenhua.html">磁山文化</a></li>
+                </ul>
+                <ul class="droplist">
+                    <li><a href="wenhua.html">女娲文化</a></li>
+                </ul>
+                <ul class="droplist">
+                    <li><a href="wenhua.html">曹魏建安文化</a></li>
+                </ul>                                       
+                <ul class="droplist">
+                    <li><a href="wenhua.html">边区革命文化</a></li>
+                </ul>
+                <ul class="droplist">
+                    <li><a href="wenhua.html">北齐石窟文化</a></li>
+                </ul>             
+                <ul class="droplist">
+                    <li><a href="wenhua.html">磁州窑文化</a></li>
+                </ul>
+                <ul class="droplist">
+                    <li><a href="wenhua.html">广府太极文化</a></li>
+                </ul>
+                <ul class="droplist">
+                    <li><a href="wenhua.html">成语典故文化</a></li>
+                </ul>                                       
+                <ul class="droplist">
+                    <li><a href="wenhua.html">梦文化</a></li>
+                </ul>
+                <ul class="droplist">
+                    <li><a href="wenhua.html">鸡泽毛遂文化</a></li> 
+                </ul>
+            </li>
+            <li><a href="jingdian.html">旅游圣地</a>
+                <ul class="droplist">
+                    <li><a href="jingdian.html">娲皇宫</a></li>
+                </ul>             
+                <ul class="droplist">
+                    <li><a href="jingdian.html">京娘湖</a></li>
+                </ul>
+                <ul class="droplist">
+                    <li><a href="jingdian.html">响堂山石窟</a></li>
+                </ul>
+                <ul class="droplist">
+                    <li><a href="jingdian.html">七步沟</a></li>
+                </ul>                                       
+                <ul class="droplist">
+                    <li><a href="jingdian.html">古武当山</a></li>
+                </ul>
+            </li>
+            <li><a href="meishi.html">美食天堂</a></li>
+            <li><a href="feiyi.html">非遗文化</a></li>
+            <li><a href="shehui.html">社会事业</a></li>
+            <li><a href="liuyan.html">在线留言</a></li>
+        </ul>
+    </div>
+</div>
+<div class="swiper-container">
+    <div class="swiper-wrapper">
+        <div class="swiper-slide"><img src="images/b0.png"></div>
+        <div class="swiper-slide"><img src="images/b1.png"></div>
+        <div class="swiper-slide"><img src="images/b2.png"></div> <!-- 这里假设你有轮播图图片slide1.png等，根据实际图片路径和文件名修改 -->
+        <div class="swiper-slide"><img src="images/b3.png"></div>
+        <div class="swiper-slide"><img src="images/b4.png"></div>
+        <div class="swiper-slide"><img src="images/b5.png"></div>
+        <div class="swiper-slide"><img src="images/b7.png"></div>
+        <div class="swiper-slide"><img src="images/b0.png"></div>
+    </div>
+    <div class="swiper-pagination"></div> <!-- 用于显示分页器（小圆点形式的页码） -->
+    <div class="swiper-button-next"></div> <!-- 下一页按钮 -->
+    <div class="swiper-button-prev"></div> <!-- 上一页按钮 -->
+</div>
+<div class="main">
+    <div class="main_left">
+        <div class="pic">
+            <img src="images/pic1.png">
+        </div>
+        <div class="search">
+            <input type="button" class="btn">
+        	<input type="text"  class="text"/>
+        </div>
+        <div class="left_nav">
+            <ul>
+                <li><a href="index.html">首页 </a></li>  
+                <li><a href="lishi.html">历史长河</a></li>
+                <li><a href="dili.html">自然地理</a></li>
+                <li><a href="wenhua.html">历史文化</a></li>
+                <li><a href="jingdian.html">旅游圣地</a></li>
+                <li><a href="meishi.html">美食天堂</a></li>
+                <li><a href="feiyi.html">非遗文化</a></li>
+                <li><a href="shehui.html">社会事业</a></li>
+                <li><a href="liuyan.html">在线留言</a></li>
+            </ul>
+        </div>  
+    </div>
+    <div class="main_right">
+    	<div class="jianjie">
+        	<h2>邯郸简介</h2>
+            <hr align="center"/>
+             <p>邯郸市，位于河北省南端，西依太行山脉，东接华北平原，与晋、鲁、豫三省接壤，是京津冀协同发展和中原经济区区域性中心城市，也是国家重点建设的老工业基地。
+                邯郸市是中国河北省下辖地级市，Ⅱ型大城市，是国务院批复确定的河北省南部地区中心城市。
+                邯郸是东出西联、通南达北的重要节点，境内铁路有京广铁路、邯长铁路、邯济铁路、邯黄铁路和京广高铁；干线公路有6条高速公路，7条国道及17条省道。
+            </p>
+            <p>
+                邯郸市是国家历史文化名城，有3100年的建城史。战国时期邯郸作为赵国都城达158年；西汉时期，邯郸为赵国（藩国）王都，与洛阳、临淄、宛城、成都共享“五大都会”盛名；
+                三国魏晋南北朝时期，邯郸南部的邺城（今临漳县境内）先后为曹魏、后赵、冉魏、前燕、东魏、北齐六朝古都；五代时期，邯郸东部的大名初为后唐国都，后为后唐、后晋、后汉、后周和北宋的陪都。
+                出自邯郸或与邯郸有关的成语典故达1584条，被誉为“中国成语典故之都”
+            </p>
+            <p>
+            	截至2023年末，全市下辖6个区、11个县、代管1个县级市：武安市，总面积12066平方千米，常住人口917.31万人。邯郸市生产总值完成4382.2亿元，同比增长5.7%。
+            </p>
+            <img src="images/pic1.png">
+        </div>
+    </div>
+</div>
+<div class="foot">
+    <p>邯郸</p>
+    <p>版权所有© [侯正浩] [2024-2024]部分权利归原作者所有</p>
+    <button id="backToTopBtn">返回顶部</button> <!-- 添加返回顶部按钮 -->
+</div>
+<script src="JavaScript/swiper-bundle.min.js"></script>
+    <script>
+        const swiper = new Swiper('.swiper-container', {
+            autoplay: {
+                delay: 2000, // 自动播放的间隔时间，单位为毫秒，这里设置为3秒切换一次图片
+                disableOnInteraction: false // 用户操作（如点击切换、滑动切换）后是否继续自动播放，设置为false表示继续自动播放
+            },
+            pagination: {
+                el: '.swiper-pagination', // 关联分页器元素
+            },
+            navigation: {
+                nextEl: '.swiper-button-next', // 关联下一页按钮元素
+                prevEl: '.swiper-button-prev', // 关联上一页按钮元素
+            },
+        });
+    </script>
+<script src="JavaScript/2.js"></script>
+</body>
+</html>
